@@ -6,9 +6,10 @@ Z2H 프로젝트 진척 보고서 모음 (public).
 
 ## Reports
 
-| 기간 | 파일 |
+| 종류 | 파일 |
 |---|---|
-| 2026-05-06 ~ 2026-05-08 (3 day sprint) | [PROGRESS_2026_05_06_to_2026_05_08.md](PROGRESS_2026_05_06_to_2026_05_08.md) |
+| **종합 보고서 (master)** | [`MASTER_REPORT_2026_05_08.md`](MASTER_REPORT_2026_05_08.md) — 프로젝트 전체 overview + 진척 + 로드맵 |
+| 3-day sprint (5/06~5/08) 상세 | [`PROGRESS_2026_05_06_to_2026_05_08.md`](PROGRESS_2026_05_06_to_2026_05_08.md) |
 
 ## Related repos
 
